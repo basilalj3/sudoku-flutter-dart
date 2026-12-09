@@ -1,0 +1,23 @@
+name: sudoku_app
+description: "Sudoku game in Flutter - case study for CS3713T (evaluating Dart)."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.12.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  # Pure Dart game logic, kept in its own package.
+  sudoku_core:
+    path: ../sudoku_core
+
+dev_dependencies:
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/puzzles.json
